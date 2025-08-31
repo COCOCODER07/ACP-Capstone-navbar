@@ -1,0 +1,21 @@
+.topnav {
+overflow: hidden;
+background-color: #eadccf;
+}
+.topnav a {
+float: left;
+text-align: center;
+color: #d28f41;
+padding: 14px 16px;
+text-decoration: none;
+font-size: 17px;
+}
+.topnav a:hover {
+background-color: #acbcb2;
+color: black;
+}
+h1 {
+font-family: monospace;
+color: #93866b;
+text-decoration: underline #313919;
+}
